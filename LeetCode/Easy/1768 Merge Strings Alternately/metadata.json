@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    string mergeAlternately(string word1, string word2) {\n        string ans=\"\";\n        int i=0;\n        int j=0;\n        while(i<word1.size() || j<word2.size()){\n            if(i<word1.size()){\n                ans+=word1[i];\n                i++;\n            }\n            if(j<word2.size()){\n                ans+=word2[j];\n                j++;\n            }\n            \n        }\n        return ans;\n        \n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Merge Strings Alternately",
+  "problemNumber": "1768",
+  "submissionDate": "2026-12-08T16:46:37.518Z",
+  "submissionUrl": "https://leetcode.com/problems/merge-strings-alternately/submissions/2212526512/"
+}
