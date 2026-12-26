@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int bulbSwitch(int n) {\n        \n        return sqrt(n);\n    }\n};",
+  "difficulty": "Medium",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Bulb Switcher",
+  "problemNumber": "319",
+  "submissionDate": "2026-12-26T18:45:23.276Z",
+  "submissionUrl": "https://leetcode.com/problems/bulb-switcher/submissions/2225402903/"
+}
