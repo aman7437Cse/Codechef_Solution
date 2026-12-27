@@ -1,0 +1,10 @@
+{
+  "code": "class Solution {\npublic:\n    int numWaterBottles(int numBottles, int numExchange) {\n        int count=0;\n        int temp=numBottles;\n        while(temp>=numExchange){\n        \n            count+=temp/numExchange;\n            temp=temp/numExchange +(temp % numExchange);\n            \n\n        }\n        return numBottles+count;\n    }\n};",
+  "difficulty": "Easy",
+  "language": "c++",
+  "platform": "LeetCode",
+  "problemName": "Water Bottles",
+  "problemNumber": "1518",
+  "submissionDate": "2026-12-27T07:19:22.065Z",
+  "submissionUrl": "https://leetcode.com/problems/water-bottles/submissions/2225747480/"
+}
